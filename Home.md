@@ -2,4 +2,4 @@
 [First](https://github.com/shital2212/NewRepoFeb2026/wiki/First)
 Second 
 Third
-About us
+[AboutUs](https://github.com/shital2212/NewRepoFeb2026/wiki/aboutus)
