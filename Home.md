@@ -1,5 +1,5 @@
 # Welcome to the NewRepoFeb2026 wiki!
-[First]()
+[First](https://github.com/shital2212/NewRepoFeb2026/wiki/First)
 Second 
 Third
 About us
